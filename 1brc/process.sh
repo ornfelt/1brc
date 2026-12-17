@@ -17,7 +17,7 @@
 
 if [ -z "$1" ]
   then
-    echo "Usage: process_output.sh <fork name>"
+    echo "Usage: process.sh <fork name>"
     exit 1
 fi
 
